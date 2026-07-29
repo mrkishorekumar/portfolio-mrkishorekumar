@@ -1,0 +1,30 @@
+customHeaders:
+  # HTML should always be checked for updates
+  - pattern: "/index.html"
+    headers:
+      - key: Cache-Control
+        value: no-cache, no-store, must-revalidate
+
+  # CSS
+  - pattern: "**/*.css"
+    headers:
+      - key: Cache-Control
+        value: public, max-age=86400
+
+  # JavaScript
+  - pattern: "**/*.js"
+    headers:
+      - key: Cache-Control
+        value: public, max-age=86400
+
+  # Images
+  - pattern: "**/*.{png,jpg,jpeg,gif,svg,webp,ico}"
+    headers:
+      - key: Cache-Control
+        value: public, max-age=604800
+
+  # Fonts
+  - pattern: "**/*.{woff,woff2,ttf,eot}"
+    headers:
+      - key: Cache-Control
+        value: public, max-age=604800

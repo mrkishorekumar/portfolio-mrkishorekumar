@@ -1,0 +1,2 @@
+const navToggle=document.getElementById('navToggle');const navLinks=document.getElementById('navLinks');navToggle.addEventListener('click',()=>navLinks.classList.toggle('open'));navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));function tick(){const el=document.getElementById('clock');const now=new Date();const opts={timeZone:'Asia/Kolkata',hour12:!1,hour:'2-digit',minute:'2-digit',second:'2-digit'};el.textContent=now.toLocaleTimeString('en-GB',opts)+' IST'}
+tick();setInterval(tick,1000)
